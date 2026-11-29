@@ -10,12 +10,14 @@
 
 #define MyAppName "bip-openssl"
 #define MyAppVersion "4.1.0"
+#define MyAppPublisher "Laurent Magan"
 
 [Setup]
 ;AppName=bip-openssl
 ;AppVersion=4.0.3
 AppName={#MyAppName}
 AppVersion={#MyAppVersion}
+AppPublisher={#MyAppPublisher}
 WizardStyle=modern dynamic
 DefaultDirName={autopf}\bip-openssl
 DefaultGroupName=bip
